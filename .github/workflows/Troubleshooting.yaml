@@ -30,7 +30,7 @@ jobs:
           lfs: true
 
       - name: Troubleshooting
-        uses: microsoft/AL-Go/Actions/Troubleshooting@fb39ffc36c38924dda2352ae403c4c3edb158fef
+        uses: microsoft/AL-Go/Actions/Troubleshooting@d3e9ad7c3f57a332b15e6d02497aba5dab0ba7c0
         with:
           shell: pwsh
           gitHubSecrets: ${{ toJson(secrets) }}
